@@ -1,0 +1,30 @@
+GET : http://localhost:8080/customer/3
+
+
+POST : http://localhost:8080/customer
+{
+    "name": "Jane",
+    "customerOrders": [
+        {
+            "product": "mac"
+        },
+        {
+            "product": "iphone"
+        }
+    ]
+}
+
+PUT : http://localhost:8080/customer/4
+{
+    "name": "Jane",
+    "customerOrders": [
+        {
+            "product": "don't include ids for new children"
+        },
+        {
+            "id": 3,
+            "product": "include ids for children those are updated"
+        }
+    ]
+}
+
